@@ -1,4 +1,4 @@
-# CS-550 Final project Group X: 
+# CS-550 Final project Group X
 
 ## Decidability in the Hyperreals: Formal Verification of Non-Standard Analysis
 
